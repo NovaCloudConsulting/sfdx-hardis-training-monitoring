@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExternalClientApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <contactEmail>ndemoulin@novacloudconsulting.ca</contactEmail>
+    <description>External Client App used by sfdx-hardis for org monitoring authentication. Documentation: https://sfdx-hardis.cloudity.com/salesforce-monitoring-config-home/</description>
+    <distributionState>Local</distributionState>
+    <isProtected>false</isProtected>
+    <label>sfdxhardismon_orgfarm_a8b3f03a</label>
+    <orgScopedExternalApp>00Dg700000Qls1C:sfdxhardismon_orgfarm_a8b3f03a</orgScopedExternalApp>
+</ExternalClientApplication>
