@@ -1,4 +1,8 @@
 instanceUrl: https://orgfarm-a8b3f03a95-dev-ed.develop.my.salesforce.com
 targetUsername: novacloudconsulting.55e9f7bb52b1@agentforce.com
-msTeamsWebhookUrl:
+msTeamsWebhookUrl: null
 deploymentRepository: https://github.com/nicodemoulin/sfdx-hardis-training.git
+notificationConfig:
+  - key: ORG_LIMITS
+    notifications:
+      email: log
